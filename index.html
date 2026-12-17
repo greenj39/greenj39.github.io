@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joseph Green</title>
+  <meta name="description" content="Joseph Green: computer science student at Rowan University. Software, refactoring, and testing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="site-name" href="#top">Joseph Green</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#personal">Personal</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- ============ INTRO ============ -->
+    <section id="about" class="section intro">
+      <h1>Joseph Green</h1>
+      <p class="lede">
+        Computer science student at Rowan University, graduating in December 2026.
+      </p>
+      <p>
+        I primarily code in Python and Java, and have had previous experience using C++.
+        My largest project involved researching various refactoring tools alongside four teammates 
+        where we updated legacy code of a C++ 2048 game, and thoroughly compared and analyzed the results.
+      </p>
+      <p>
+        My primary takeaway from this project was that a machine can identify potential errors or problems
+        with code, but each design choice has to be contextualized by a human before mindlessly applying "fixes" 
+        to the code.
+      </p>
+      <p>
+        I'm looking for an entry-level software development role starting after graduation.
+      </p>
+      <!-- TODO(Joseph): adjust the line above if you want to name a specific kind of role. -->
+      <p class="intro-links">
+        <a href="mailto:joemgreen1@gmail.com">joemgreen1@gmail.com</a>
+        
+        <span class="sep">·</span> <a href="https://github.com/greenj39">GitHub</a> 
+      </p>
+    </section>
+
+    <!-- ============ SELECTED WORK ============ -->
+    <section id="work" class="section">
+      <h2>Selected work</h2>
+
+      <article class="project">
+        <header class="project-header">
+          <h3>Comparing refactoring tools on a legacy C++ codebase</h3>
+          <p class="project-meta">
+            Team of 5 · Agile/Scrum · C++, Catch2, CMake, Git · Spring 2026
+          </p>
+          <p class="project-links">
+            <a href="files/refactoring-tools-research-paper.pdf">Read the research paper (PDF)</a>
+          </p>
+        </header>
+
+        <p>
+          We put unit tests around a C++ terminal version of <em>2048</em>, then ran
+          SonarQube, CLion, Clang-Tidy, and ReSharper C++ against the same files to see which
+          suggestions actually improved the code. Plenty of them didn't: changing
+          <code>enum</code> to <code>enum class</code> broke array indexing, and moving
+          functions into an anonymous namespace caused linker errors. Every test still passed
+          after each tool's refactor.
+        </p>
+
+        <p>I was responsible for using CLion's built in refactoring system to identify potential "code smells", 
+          and make choices on which types of potential errors should be changed or left alone in order to best fit
+           with the original intention of the program.
+        </p>
+      </article>
+
+      <article class="project">
+        <header class="project-header">
+          <h3>Finding patterns in car crash data</h3>
+          <p class="project-meta">
+            Data mining · Python, scikit-learn, NumPy, Matplotlib
+            <!-- TODO(Joseph): add the semester -->
+          </p>
+        </header>
+
+        <p>
+          I analyzed a dataset of car crashes to find correlations between the factors
+          involved in each crash, using various libraries such as scikit-learn, NumPy, and Matplotlib
+           to analyze and visualize data.  I was also responsible for appropriate decision making when it 
+           came to cleaning the dataset while keeping information as accurate as possible.
+        </p>
+        <!-- TODO(Joseph): add 1-2 sentences of specifics: which dataset, which factors you
+             compared (weather, time of day, road type, severity...), what was hard about the
+             data, and the most interesting correlation you found. A link to the code or a
+             writeup would help too. -->
+      </article>
+    </section>
+
+    <!-- ============ OUTSIDE OF CLASS ============ -->
+    <section id="personal" class="section">
+      <h2>Outside of class</h2>
+      <p>
+        Most of my free time goes to games, especially immersive, isolating worlds like
+        <em>Dark Souls</em> and <em>Terraria</em>.
+      </p>
+      <p>
+        I'm also moderately obsessed with computer accessories, which lately means trying out
+        far more keyboard switches than any one person needs.
+      </p>
+      <p>
+        I have recently gained a fairly large interest in music as well, listening to tons of black metal
+        from various countries around the globe.
+      </p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Proficient in Java and Python; some experience with C++</dd>
+
+        <dt>Code quality</dt>
+        <dd>
+          Refactoring legacy code; static analysis with SonarQube, Clang-Tidy, CLion
+          inspections, and ReSharper C++
+        </dd>
+
+        <dt>Testing</dt>
+        <dd>Unit testing (Catch2 for C++), regression testing around refactors</dd>
+
+        <dt>Data</dt>
+        <dd>Some experience with machine learning and data mining (scikit-learn, NumPy, Matplotlib)</dd>
+
+        <dt>Process</dt>
+        <dd>Agile/Scrum team development, Git and branch-based workflows, technical research and writing</dd>
+      </dl>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <p>
+        <strong>B.S. in Computer Science</strong>, Rowan University, Glassboro, NJ<br>
+        Expected December 2026
+      </p>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>
+        The best way to reach me is by email:
+        <a href="mailto:joemgreen1@gmail.com">joemgreen1@gmail.com</a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Joseph Green</p>
+    </div>
+  </footer>
+
+</body>
+</html>
